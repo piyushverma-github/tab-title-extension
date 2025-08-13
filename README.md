@@ -34,3 +34,7 @@ To load this extension in your browser for testing:
     * The "Tab Title Viewer" extension icon will now appear in your browser's toolbar.
     * Click the icon to open the popup.
     * Click the "Get Tab Title" button to see the title of your current tab.
+Screenshots:
+<img width="1135" height="795" alt="Screenshot 2025-08-13 110648" src="https://github.com/user-attachments/assets/d81a2a1c-be8a-4715-ab9b-11f515cded7a" />
+<img width="1919" height="995" alt="Screenshot 2025-08-13 110734" src="https://github.com/user-attachments/assets/89369f3e-ae4f-4c06-8c47-d28213cce0e9" />
+
